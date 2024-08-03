@@ -80,7 +80,7 @@ For assistance or to report issues:
 
 ## License
 
-PamStudents is licensed under the [MIT License](https://opensource.org/licenses/MIT). For more details, see the [LICENSE](https://github.com/Xnuvers007/pamstudents/blob/main/LICENSE) file.
+PamStudents is licensed under the [MIT License](https://opensource.org/licenses/MIT). For more details, see the [LICENSE](https://github.com/Xnuvers007/pamstudents/blob/master/LICENSE) file.
 
 ## Images
 ### Main
@@ -105,4 +105,4 @@ A: The latest updates and release notes are available on our [GitHub Releases](h
 
 **Q: Does this app contain any malicious apps?**
 
-A: You can check here for the rest and there it is complete and reliable [https://www.virustotal.com/gui/file/b828111df11c4b0ae71dccda936a62b3b8347817fd882e6c6558929264c9f4a6/detection](https://www.virustotal.com/gui/file/b828111df11c4b0ae71dccda936a62b3b8347817fd882e6c6558929264c9f4a6/detection) and has SHA-256 b828111df11c4b0ae71dccda936a62b3b8347817fd882e6c6558929264c9f4a6
+A: You can check here for the rest and there it is complete and reliable [VirusTotal](https://www.virustotal.com/gui/file/b828111df11c4b0ae71dccda936a62b3b8347817fd882e6c6558929264c9f4a6/detection) and has SHA-256 b828111df11c4b0ae71dccda936a62b3b8347817fd882e6c6558929264c9f4a6
