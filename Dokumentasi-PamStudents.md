@@ -11,8 +11,8 @@ Selamat datang di dokumentasi komprehensif untuk **PamStudents**, pendamping uta
 5. [Kontribusi](#kontribusi)
 6. [Dukungan](#dukungan)
 7. [Lisensi](#lisensi)
-8. [FAQ](#faq)
-
+8. [Gambar](#gambar)
+9. [FAQs](#faqs)
 ---
 
 ## Pengenalan
@@ -69,7 +69,7 @@ Kami menghargai kontribusi untuk meningkatkan PamStudents! Untuk berkontribusi:
 4. **Lakukan Perubahan**: Implementasikan perubahan Anda dan uji dengan seksama.
 5. **Kirim Pull Request**: Dorong perubahan Anda ke GitHub dan kirim pull request untuk ditinjau.
 
-Untuk panduan lengkap, silakan lihat [Panduan Kontribusi](https://github.com/Xnuvers007/pamstudents/blob/main/CONTRIBUTING.md).
+Untuk panduan lengkap, silakan lihat [Panduan Kontribusi](https://github.com/Xnuvers007/pamstudents/blob/master/CONTRIBUTING.md).
 
 ## Dukungan
 
@@ -106,7 +106,3 @@ J: Pembaruan terbaru dan catatan rilis tersedia di halaman [Rilis GitHub](https:
 **T: Apakah aplikasi ini mengandung aplikasi berbahaya?**
 
 J: Anda dapat memeriksa di sini untuk memastikan aplikasi aman dan dapat diandalkan: [VirusTotal](https://www.virustotal.com/gui/file/b828111df11c4b0ae71dccda936a62b3b8347817fd882e6c6558929264c9f4a6/detection) dengan SHA-256 b828111df11c4b0ae71dccda936a62b3b8347817fd882e6c6558929264c9f4a6
-
----
-
-Dokumentasi ini dirancang untuk memberikan informasi yang jelas dan berguna bagi pengguna dan kontributor **PamStudents**. Semoga bermanfaat!
