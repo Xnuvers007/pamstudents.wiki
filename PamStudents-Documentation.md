@@ -11,7 +11,8 @@ Welcome to the comprehensive documentation for **PamStudents**, your essential c
 5. [Contributing](#contributing)
 6. [Support](#support)
 7. [License](#license)
-8. [FAQs](#faqs)
+8. [Images](#images)
+9. [FAQs](#faqs)
 
 ---
 
